@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f9dce5" />
+    <meta name="description" content="Una invitación especial para Amanda." />
+    <title>Para Amanda ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="hearts" aria-hidden="true"></div>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Activar sonido ambiental">
+      <span aria-hidden="true">♫</span><span>Sonido</span>
+    </button>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <p class="eyebrow reveal">10 · 12 · 2026</p>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <p class="hero-kicker reveal">Para una persona muy especial</p>
+        <h1 class="reveal">Hola, <em>Amanda.</em></h1>
+        <p class="hero-copy reveal">Hay cosas que merecen decirse con calma, intención y un poquito de magia.</p>
+        <a href="#historia" class="primary-button reveal">Descubre esto <span aria-hidden="true">↓</span></a>
+        <p class="scroll-hint reveal">desliza para continuar</p>
+      </section>
+
+      <section class="story section" id="historia">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Un pequeño recorrido</p>
+          <h2>Contigo, los días normales se sienten <em>especiales.</em></h2>
+          <p>Esta página es una forma de guardar unas pocas palabras que a veces cuesta decir en voz alta.</p>
+        </div>
+
+        <div class="memory-grid">
+          <article class="memory-card card-one reveal">
+            <span class="memory-number">01</span>
+            <div class="memory-icon" aria-hidden="true">✦</div>
+            <h3>Tu manera de ser</h3>
+            <p>Hay algo en tu forma de estar que hace que todo se sienta más ligero.</p>
+          </article>
+          <article class="memory-card card-two reveal">
+            <span class="memory-number">02</span>
+            <div class="memory-icon" aria-hidden="true">♡</div>
+            <h3>Tu sonrisa</h3>
+            <p>De esas que cambian por completo el ambiente de un día cualquiera.</p>
+          </article>
+          <article class="memory-card card-three reveal">
+            <span class="memory-number">03</span>
+            <div class="memory-icon" aria-hidden="true">☾</div>
+            <h3>Los detalles</h3>
+            <p>Las conversaciones, las risas y todos esos momentos que quiero seguir compartiendo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery section" id="recuerdos">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Pequeños momentos</p>
+          <h2>Algunas imágenes que hacen que esta historia se sienta aún más <em>nuestra.</em></h2>
+          <p>Porque a veces una imagen dice lo que las palabras todavía están intentando explicar.</p>
+        </div>
+        <div class="photo-gallery">
+          <figure class="gallery-photo photo-one reveal">
+            <img src="assets/moment-one.jpg" alt="Escena anime romántica de una pareja abrazada" loading="lazy" />
+            <figcaption>Un abrazo puede decir mucho.</figcaption>
+          </figure>
+          <figure class="gallery-photo photo-two reveal">
+            <img src="assets/moment-two.jpg" alt="Escena anime de una pareja sentada bajo un árbol" loading="lazy" />
+            <figcaption>Contigo, todo se siente más tranquilo.</figcaption>
+          </figure>
+          <figure class="gallery-photo photo-three reveal">
+            <img src="assets/moment-three.jpg" alt="Escena anime de una pareja sentada de espaldas" loading="lazy" />
+            <figcaption>Los momentos sencillos también cuentan.</figcaption>
+          </figure>
+          <figure class="gallery-photo photo-four reveal">
+            <img src="assets/sakura.jpg" alt="Personaje anime de cabello rosa sonriendo" loading="lazy" />
+            <figcaption>Tu sonrisa es mi parte favorita.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="reasons section" id="razones">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Toca una razón</p>
+          <h2>Hay más de una razón para pensar que eres <em>increíble.</em></h2>
+        </div>
+        <div class="reasons-list" role="list">
+          <button class="reason reveal" type="button" data-message="Porque haces especiales hasta los momentos más sencillos.">
+            <span>01</span><strong>Tu presencia</strong><i aria-hidden="true">+</i>
+          </button>
+          <button class="reason reveal" type="button" data-message="Porque contigo las conversaciones se quedan dando vueltas en mi cabeza de la mejor manera.">
+            <span>02</span><strong>Tu forma de ver el mundo</strong><i aria-hidden="true">+</i>
+          </button>
+          <button class="reason reveal" type="button" data-message="Porque tu autenticidad es una de las cosas que más admiro de ti.">
+            <span>03</span><strong>Ser tú, sin esfuerzo</strong><i aria-hidden="true">+</i>
+          </button>
+        </div>
+        <p id="reasonMessage" class="reason-message" aria-live="polite">Elige una razón para descubrir un mensaje.</p>
+      </section>
+
+      <section class="letter section" id="carta">
+        <div class="letter-paper reveal">
+          <p class="eyebrow">Una carta para ti</p>
+          <div id="typedLetter" class="letter-text" aria-live="polite"></div>
+          <p class="signature">Con cariño,<br /><em>Maximiliano</em></p>
+        </div>
+      </section>
+
+      <section class="question section" id="pregunta">
+        <div class="envelope reveal" id="envelope" aria-hidden="true">
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart">♥</div>
+        </div>
+        <p class="eyebrow reveal">La pregunta importante</p>
+        <h2 class="reveal">Amanda, ¿quieres ser mi <em>novia?</em></h2>
+        <p class="question-copy reveal">Me encantaría que esta fuera una historia que podamos seguir escribiendo juntos, a nuestro ritmo.</p>
+        <div class="answer-buttons reveal" id="answerButtons">
+          <button class="primary-button answer-yes" type="button" data-answer="Sí, quiero">Sí, quiero 💕</button>
+          <button class="secondary-button answer-think" type="button" data-answer="Necesito pensarlo">Necesito pensarlo</button>
+        </div>
+        <p class="privacy-note reveal">Tu respuesta se tratará con respeto.</p>
+      </section>
+
+      <section class="answer-screen section" id="answerScreen" hidden aria-live="polite">
+        <div class="answer-content">
+          <div id="answerIcon" class="answer-icon" aria-hidden="true">✦</div>
+          <p class="eyebrow" id="answerEyebrow">Gracias por responder</p>
+          <h2 id="answerTitle"></h2>
+          <p id="answerText"></p>
+          <p class="send-status" id="sendStatus"></p>
+          <button class="secondary-button" type="button" id="restartButton">Volver a leer</button>
+        </div>
+      </section>
+    </main>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <!-- EmailJS se carga sólo si completas la configuración en script.js. -->
+    <script src="script.js"></script>
+  </body>
+</html>
